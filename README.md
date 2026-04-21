@@ -1,2 +1,30 @@
-# -productivity-dashboard-react
-Modern productivity dashboard built with React and Vite. Manage tasks, track weekly progress, organize categories, and stay productive.
+# Productivity Dashboard for Students & Freelancers
+
+A modern and responsive productivity dashboard built with React.
+
+## Features
+
+- Add tasks
+- Edit tasks
+- Delete tasks
+- Mark tasks as completed
+- Filter by category
+- Weekly progress tracker
+- LocalStorage persistence
+- Responsive design
+
+## Tech Stack
+
+- React
+- Vite
+- JavaScript
+- CSS / Tailwind
+- LocalStorage
+
+## Goal
+
+Build a real-world React portfolio project while learning modern frontend development.
+
+## Status
+
+🚧 In Development
